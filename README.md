@@ -23,7 +23,7 @@ Current stage:
   -Rebuild nw.js with ffmpeg flag set to "ChromeOS" to support more video formats
 </pre>
 
-**Project to-do and problems:** <a href="https://github.com/users/banekondic1996/projects/5/views/2">link</a><br>
+**Project to-do and problems:** <a href="https://github.com/users/banekondic1996/projects/5/views/2">link</a></br></br>
 1.Music/video play, video switching, frequency analyzer, video view transformation:
 
 https://github.com/user-attachments/assets/c7cc81c9-d925-48c6-a73a-66cf569e6748
