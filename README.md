@@ -25,7 +25,9 @@ Current stage:
 
 **Project to-do and problems:** <a href="https://github.com/users/banekondic1996/projects/5/views/2">link</a><br>
 1.Music/video play, video switching, frequency analyzer, video view transformation:
+
 https://github.com/user-attachments/assets/c7cc81c9-d925-48c6-a73a-66cf569e6748
+
 3.Frequency analyzer + visualizer on (image)
 <img width="1073" height="647" alt="image" src="https://github.com/user-attachments/assets/90fb76dc-8c9e-4387-8078-ba08ec59088f" />
 
