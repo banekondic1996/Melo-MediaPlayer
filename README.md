@@ -24,12 +24,9 @@ Current stage:
 </pre>
 
 **Project to-do and problems:** <a href="https://github.com/users/banekondic1996/projects/5/views/2">link</a><br>
-Images of UI:
-1. Video play, with video trimming support
-![image](https://github.com/banekondic1996/Melo/assets/22860264/23640013-c79b-4483-9d06-8584f75f881d)
-2. Music play
-![image](https://github.com/banekondic1996/Melo/assets/22860264/7f21765e-959b-4773-be2f-dd6e45e1effd)
-3.Frequency analyzer + visualizer on
+1.Music/video play, video switching, frequency analyzer, video view transformation:
+https://github.com/user-attachments/assets/c7cc81c9-d925-48c6-a73a-66cf569e6748
+3.Frequency analyzer + visualizer on (image)
 <img width="1073" height="647" alt="image" src="https://github.com/user-attachments/assets/90fb76dc-8c9e-4387-8078-ba08ec59088f" />
 
 
